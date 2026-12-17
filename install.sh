@@ -11,7 +11,7 @@ else
   rm -rf "$HOME/.local/opt/nvim-linux-$ARCH"
 
   curl -fsSL https://github.com/neovim/neovim/releases/latest/download/nvim-linux-$ARCH.tar.gz \
-    | tar -xzf "$HOME/.local/opt"
+    | tar -C "$HOME/.local/opt" -xzf -
 
   ln -s "$HOME/.local/opt/nvim-linux-$ARCH/bin/nvim" "$HOME/.local/bin/nvim"
 fi
